@@ -3,8 +3,8 @@
   "artifacts": {
     "sdist": {
       "name": "emo_cyber-0.3.0.tar.gz",
-      "sha256": "7de07b495640a126f6be90b8a0b178a7ec73bd4e740d8a5ac7bf661ffe20925e",
-      "size": 952159
+      "sha256": "af840d1e45000ecba6fcee1150cfc1aeb515e174d0a1a46949e2fcf25ff2f864",
+      "size": 952617
     },
     "wheel": {
       "name": "emo_cyber-0.3.0-py3-none-any.whl",
