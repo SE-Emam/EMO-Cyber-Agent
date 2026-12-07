@@ -14,7 +14,7 @@ over CLI, MCP, or Python, with zero code changes and zero invented results.**
 
 | | |
 |---|---|
-| ✅ **2,738 tests green** | Full suite passing, 36/36 schemas valid |
+| ✅ **2,729 tests passing** | 2,747 collected · 14 declared skips · 4 known-red (release-artifact identity ×3, SIGINT flake ×1) — see `docs/evidence/LT-P0-0-baseline-run.md`; 36/36 schemas valid |
 | 🔌 **7 MCP tools** | Works with OpenCode, Pi, Hermes, Jan, AnythingLLM |
 | 🖥️ **3 OSs proven** | Live runtime parity: Linux + Windows + macOS |
 | 🔒 **Read-only by design** | Default-deny policy engine; it cannot edit your code |
@@ -153,7 +153,7 @@ Register once as an MCP server, then delegate from any compatible host:
 { "mcpServers": { "emo-cyber-agent": { "command": "cyber-agent", "args": ["mcp"] } } }
 ```
 
-Seven tools (the last opt-in): `cyber_audit`, `cyber_review`,
+Seven tools (the last two opt-in for host registration): `cyber_audit`, `cyber_review`,
 `cyber_verify`, `cyber_report`, `cyber_status`, `cyber_extensions`,
 `cyber_threat_intel`. Transports: stdio plus Streamable HTTP
 (localhost by default, with Host/Origin/session validation).
@@ -221,7 +221,7 @@ Per-platform evidence lives in `docs/evidence/`:
 | Linux (ubuntu-24.04, Python 3.11 + 3.14) | **Runtime PASS** — 234/234 checks ×2 combos (wheel + sdist + PyPI origins; `POST-T021-linux-parity.md`) |
 | Windows (windows-2025, Python 3.11 + 3.14) | **Runtime PASS** — 234/234 ×2 combos; live PowerShell session NOT-EXECUTED, documented gap (`POST-T021-windows-parity.md`) |
 | Android emulator (API 34, ARM64) via Termux | **PASS** — install + CLI/MCP/HTTP/security/E2E + independent review; verified working, not an officially supported platform (`POST-T021-android-assessment.md`) |
-| macOS (arm64) | **PASS** — full suite 2720 passed / 0 failed + live CLI/MCP checks (`POST-T021-regression.md`) |
+| macOS (arm64) | **PASS** — full suite 2720 passed / 0 failed at the pre-0.3.0 commit, 8–9 Oct 2026 + live CLI/MCP checks (`POST-T021-regression.md`) |
 
 Honestly open (never inflated to PASS): Pi/Jan native delegation and
 AnythingLLM adversarial-via-host are `ENVIRONMENT-BLOCKED` with reproducible
